@@ -22,6 +22,7 @@ The current texts are always at:
 | `2026-11-18b/` | Privacy policy only: item 1 now also lists Casa NUA's data server (monitor6529-data), which the app reads first, with GitHub as backup. It serves the same public signed files and keeps no record of requests. |
 | `2026-12-14/` | Privacy policy only: instant alerts now also on Android (Pro, on by default): the notification address from Google's Firebase Cloud Messaging, Google Play's Play Integrity proof checked at each registration, and alerts delivered through Google; pushes carry the alert's facts and the public wallet of the account concerned; the Android app includes no Firebase Analytics. Terms and support are unchanged. |
 | `2026-12-14b/` | Support text only: the Android app is on Google Play, no longer in testing (the Wear OS watch app is not on Google Play yet); the note about the TestFlight beta is removed, as the public iPhone beta has ended. The privacy policy and terms are unchanged. |
+| `2026-12-14c/` | Support text only: the alerts and privacy paragraphs now match the privacy policy of 2026-12-14 (with Pro, instant alerts are sent by Casa NUA's alert server on iPhone and Android, on by default and can be switched off; the app sends Casa NUA nothing about you except that record); the Android subscription includes the Wear OS watch app once it arrives on Google Play. The privacy policy and terms are unchanged. |
 
 ---
 
